@@ -3,6 +3,7 @@
 - [Überschrift](weitere/Überschrift.md)
 - [Artikel 2.](art-002.md)
 - [Artikel 3.](art-003.md)
+- [Artikel 4.](art-004.md)
 - [Artikel 5.](art-005.md)
 - [Artikel 6.](art-006.md)
 - [Artikel 7.](art-007.md)
