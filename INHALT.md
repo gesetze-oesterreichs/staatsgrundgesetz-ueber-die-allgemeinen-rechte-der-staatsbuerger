@@ -18,5 +18,6 @@
 - [Artikel 15.](art-015.md)
 - [Artikel 16.](art-016.md)
 - [Artikel 17.](art-017.md)
+- [Artikel 17a.](art-017a.md)
 - [Artikel 18.](art-018.md)
 - [Artikel 19.](art-019.md)
