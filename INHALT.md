@@ -7,7 +7,6 @@
 - [Artikel 5.](art-005.md)
 - [Artikel 6.](art-006.md)
 - [Artikel 7.](art-007.md)
-- [Artikel 8.](art-008.md)
 - [Artikel 9.](art-009.md)
 - [Artikel 10.](art-010.md)
 - [Artikel 10a.](art-010a.md)
