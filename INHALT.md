@@ -10,6 +10,7 @@
 - [Artikel 8.](art-008.md)
 - [Artikel 9.](art-009.md)
 - [Artikel 10.](art-010.md)
+- [Artikel 10a.](art-010a.md)
 - [Artikel 11.](art-011.md)
 - [Artikel 12.](art-012.md)
 - [Artikel 13.](art-013.md)
